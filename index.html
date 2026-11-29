@@ -18,7 +18,7 @@
 <meta name="theme-color" content="#0F172A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"RealEstateAgent","name":"Singh Property and Construction","telephone":"+918871070090","foundingDate":"2018","description":"Residential homes, residential land and plots, and property buying, selling and rentals in Bhilai, Chhattisgarh. 3 BHK Duplex, 4 BHK Duplex and Plots in Anand Nagar and SBI Colony.","makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Product","name":"3 BHK Duplex House in Anand Nagar, Bhilai"}},{"@type":"Offer","itemOffered":{"@type":"Product","name":"4 BHK Duplex House in Anand Nagar, Bhilai"}},{"@type":"Offer","itemOffered":{"@type":"Product","name":"Residential Plots in SBI Colony, Bhilai"}}],"address":{"@type":"PostalAddress","streetAddress":"Plot No. 3, Kohka Near Anandpuram Phase 2, Near Shree Vinayak Fashion, Kohka Road, Model Town","addressLocality":"Bhilai","addressRegion":"Chhattisgarh","postalCode":"490020","addressCountry":"IN"},"areaServed":[{"@type":"Place","name":"Anand Nagar, Bhilai"},{"@type":"Place","name":"SBI Colony, Bhilai"},{"@type":"Place","name":"Smriti Nagar, Bhilai"},{"@type":"Place","name":"Pushpak Nagar, Bhilai"},{"@type":"Place","name":"Kohka, Bhilai"},{"@type":"Place","name":"Model Town, Bhilai"},{"@type":"AdministrativeArea","name":"Bhilai, Chhattisgarh"}],"openingHours":"Mo-Su 11:00-19:00","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"17"},"sameAs":["https://instagram.com/rental_resale_hub"]}
 </script>
@@ -27,8 +27,8 @@
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:1rem}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;font-weight:700}
+body{font-family:"DM Sans",system-ui,sans-serif;font-weight:500;color:var(--ink);background:var(--bg);line-height:1.6;font-size:1rem}
+h1,h2,h3{font-family:"DM Sans",system-ui,sans-serif;line-height:1.12;font-weight:700;letter-spacing:-.015em}h1,h2{font-weight:800}
 [hidden]{display:none!important}
 img{max-width:100%;display:block}
 a{color:inherit}
@@ -45,7 +45,7 @@ h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin-bottom:12px}
 /* nav */
 header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;padding-top:env(safe-area-inset-top,0)}
 .nav{display:flex;align-items:center;gap:20px;min-height:64px}
-.brand{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:1.1rem;text-decoration:none;margin-right:auto;line-height:1.2}
+.brand{font-family:"DM Sans",system-ui,sans-serif;font-weight:700;font-size:1.1rem;text-decoration:none;margin-right:auto;line-height:1.2}
 .nav nav{display:flex;gap:22px}
 .nav nav a{text-decoration:none;font-weight:500;color:#CBD5E1}.nav nav a:hover{color:var(--goldl)}
 .nav .btn{padding:8px 14px;min-height:40px;font-size:.92rem}
@@ -54,12 +54,17 @@ header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;paddin
 .hero{position:relative;min-height:calc(100svh - 64px);display:flex;align-items:flex-end;color:#fff;padding:0;overflow:hidden;background:var(--navy)}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
 .hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(15,23,42,.95) 0%,rgba(15,23,42,.78) 36%,rgba(15,23,42,.2) 68%,rgba(15,23,42,.45) 100%)}
-.hero .wrap{position:relative;z-index:2;padding-bottom:48px;padding-top:120px}
-.hero h1{font-size:clamp(2rem,5.4vw,3.8rem);max-width:16ch;margin-bottom:14px}
-.hero p{max-width:52ch;color:#E2E8F0;margin-bottom:20px}
-.badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
-.badges span{border:1px solid rgba(245,158,11,.7);color:#FDE68A;border-radius:999px;padding:5px 14px;font-size:.9rem;font-weight:600;background:rgba(15,23,42,.5)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:clamp(56px,10vh,96px);padding-top:120px}
+.hero h1{font-size:clamp(2.1rem,5.6vw,4rem);max-width:15ch;margin-bottom:20px;letter-spacing:-.025em}
+.hero p{max-width:50ch;color:#E2E8F0;font-size:clamp(1rem,2.2vw,1.2rem);margin-bottom:36px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta-main{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(135deg,#059669,#047857);color:#fff;border-color:#34D399;font-size:1.08rem;font-weight:700;padding:15px 28px;min-height:54px;box-shadow:0 8px 24px rgba(5,150,105,.45),0 0 0 4px rgba(52,211,153,.18)}
+.cta-main:hover{background:linear-gradient(135deg,#10B981,#059669)}
+.cta-main:after{content:"";position:absolute;top:-20%;left:-60%;width:40%;height:140%;z-index:-1;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:shine 4.5s ease-in-out 1.5s infinite}
+.cta-main:hover:after{animation:shine .8s ease-out 1}
+@keyframes shine{0%{left:-60%}35%,100%{left:130%}}
+@media(prefers-reduced-motion:reduce){.cta-main:after{animation:none;display:none}}
+.b-white{border-color:rgba(255,255,255,.75);color:#fff;font-weight:600}.b-white:hover{background:rgba(255,255,255,.12)}
 /* gallery */
 .tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
 .tabs button{padding:9px 18px;border-radius:999px;border:1.5px solid var(--navy);background:#fff;font:inherit;font-weight:600;cursor:pointer;color:var(--navy)}
@@ -72,7 +77,7 @@ header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;paddin
 .cb{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
 .cat{color:var(--gold);font-weight:700;font-size:.9rem}
 .card h3{font-size:1.3rem}
-.price{font-family:Fraunces,Georgia,serif;font-size:1.6rem;font-weight:700}
+.price{font-family:"DM Sans",system-ui,sans-serif;font-size:1.6rem;font-weight:700}
 .loc{display:flex;align-items:center;gap:6px;color:var(--mute);font-size:.95rem}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chips span{background:#F1F5F9;border-radius:6px;padding:3px 9px;font-size:.84rem;color:var(--navy2)}
@@ -88,7 +93,7 @@ header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;paddin
 /* why */
 .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
 .why div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
-.why b{display:block;font-family:Fraunces,Georgia,serif;font-size:1.5rem;color:var(--gold);margin-bottom:4px}
+.why b{display:block;font-family:"DM Sans",system-ui,sans-serif;font-size:1.5rem;color:var(--gold);margin-bottom:4px}
 /* contact */
 .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 @media(max-width:820px){.cgrid{grid-template-columns:1fr}section{padding:52px 0}}
@@ -146,10 +151,9 @@ dialog::backdrop{background:rgba(2,6,23,.94)}
 <div class="wrap">
 <h1>Trusted Homes &amp; Residential Lands in Bhilai Since 2018</h1>
 <p>3/4 BHK duplexes in Anand Nagar and residential land in SBI Colony, Smriti Nagar, Pushpak Nagar and Anand Nagar Bhilai — smooth buying, selling &amp; rental guidance.</p>
-<div class="badges"><span>5.0 ★ Rated (17 Reviews)</span><span>Justdial Verified</span><span>8+ Years Experience</span></div>
 <div class="cta">
-<a class="btn b-wa" href="https://wa.me/918871070090?text=Hello%20Singh%20Property%20and%20Construction%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Enquire on WhatsApp</a>
-<a class="btn b-gold" href="tel:+918871070090"><svg class="ic"><use href="#i-ph"/></svg>Call 8871070090</a>
+<a class="btn cta-main" href="https://wa.me/918871070090?text=Hello%20Singh%20Property%20and%20Construction%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Chat on WhatsApp</a>
+<a class="btn b-line b-white" href="tel:+918871070090"><svg class="ic"><use href="#i-ph"/></svg>Call 8871070090</a>
 </div>
 </div>
 </section>
@@ -190,7 +194,7 @@ dialog::backdrop{background:rgba(2,6,23,.94)}
 <p class="lead">A local, long-standing team that you can visit at our Kohka Road office.</p>
 <div class="why">
 <div><b>8 Years</b>In Bhilai, established in 2018</div>
-<div><b>5.0 / 5</b>Customer rating from 17 reviews</div>
+<div><b>5.0 / 5</b>Customer rating from 17 reviews, Justdial Verified</div>
 <div><b>End-to-end</b>Documentation and registration support</div>
 <div><b>Local</b>Homes and land in Anand Nagar and SBI Colony</div>
 </div>
